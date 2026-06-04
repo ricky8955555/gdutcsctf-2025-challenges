@@ -16,20 +16,20 @@
 
 |方向|题目名|标识符|
 |-|-|-|
-|Misc|secure-account|[secure-account](challenges/secure-account/)|
-|Misc|フラッグモザイク (Flag Mosaic)|[flag-mosaic](challenges/flag-mosaic/)|
-|OSINT|Neko Q&A|[nekoqa](challenges/nekoqa/)|
-|OSINT|广工问答|[gdutqa](challenges/gdutqa/)|
-|PPC|听题作答|[calc](challenges/calc/)|
-|Reverse|cspyshell|[cspyshell](challenges/cspyshell/)|
-|Reverse|ezenc|[ezenc](challenges/ezenc/)|
-|Reverse|モア！ジャンプ！モア！(More! Jump! More!)|[more-jump-more](challenges/more-jump-more/)|
-|Reverse|野兽仙贝的呐喊|[yajusenpai](challenges/yajusenpai/)|
-|Web|PacmanOL|[pacman-ol](challenges/pacman-ol/)|
-|Web|SlowUGI-Downloader|[slowugi-downloader](challenges/slowugi-downloader/)|
-|Web|phf[^1]|[phf](challenges/phf/)|
+|Web|0721panel|[0721panel](challenges/0721panel/)|
+|Web|nextgen-blog|[nextgen-blog](challenges/nextgen-blog/)|
+|Web|flag-missed|[flag-missed](challenges/flag-missed/)|
+|Misc|secure-account[^1]|[secure-account](challenges/secure-account/)|
+|OSINT|Neko Q&A - 1|[nekoqa](challenges/nekoqa/)|
+|OSINT|Neko Q&A - 2|[nekoqa](challenges/nekoqa/)|
+|Crypto|guess-passwd|[guess-passwd](challenges/guess-passwd/)|
+|Reverse|pickle-exe|[pickle-exe](challenges/pickle-exe/)|
+|Reverse|zig-zag|[zig-zag](challenges/zig-zag/)|
+|Reverse|pymaster|[pymaster](challenges/pymaster/)|
+|Reverse|ob 一串字母|[ob](challenges/ob/)|
+|Reverse|random|[random](challenges/random/)|
 
-[^1]: 题目 phf 未提供解题思路。
+[^1]: 题目 secure-account 题解请移步至 [adctf-2025 同名题目](https://github.com/ricky8955555/adctf-2025-challenges/tree/main/challenges/secure-account/writeup) 下查看。
 
 ## 产物下载
 
