@@ -1,0 +1,12 @@
+# Rendered writeups
+/challenges/*/writeup/writeup.pdf
+
+# Artifacts
+/challenges/*/artifacts
+/files
+
+# Solution workdir
+/challenges/*/solution
+
+# Python cache
+__pycache__/

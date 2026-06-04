@@ -1,0 +1,20 @@
+title: Neko Q&A - 1
+result: flag{}
+report: http://172.17.0.1:6572/submit
+problems:
+  - id: c60091ac-0260-42a8-bd88-d91733f1f26e
+    question: 此次比赛使用了与 adctf-2024 相同的平台，该平台使用 `bollard` 库控制 Docker，请找出平台所使用的实际版本。(格式示例：`1.2.3`)
+    validation: '\d+\.\d+\.\d+'
+    answers: ["0.17.1"]
+  - id: 43959e10-b512-4b45-bd0d-077c6044afe3
+    question: 你知道你正在回答的这个问题的 ID 是什么吗？
+    validation: '\S+'
+    answers: ["43959e10-b512-4b45-bd0d-077c6044afe3"]
+  - id: 4e5d3208-5755-4e3f-9867-4da01e53c840
+    question: 该 Q&A 灵感来源自中国大陆 **软科排名第二高校** 的同类比赛，写出所对应同类型题目的 **最佳中文名字**。(格式示例：`春日影`)
+    validation: '\S+'
+    answers: ["清北问答"]
+  - id: db0f9cdb-6550-4a05-a279-9effd9ebf1c4
+    question: 近期 Linux 因某个组件引入 Rust 代码而产生了争议，请找出 **引起这次争议的维护者** 从该组件 *维护者列表* 中移除自己，**合并至 Linux 内核主分支** 的小写完整 Commit Hash。(格式示例：`9982d71b6730d0ab8edff26fa4326ca33453cc09`)
+    validation: '[a-f0-9]{40}'
+    answers: ["f7d5db965f3e132887779c6b449452db2b807caa"]

@@ -1,0 +1,7 @@
+steps:
+  - type: Docker
+    path: .
+    config:
+      exposed:
+        - 22/tcp
+artifacts: []

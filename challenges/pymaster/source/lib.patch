@@ -1,0 +1,44 @@
+diff -ruN a/base64.py b/base64.py
+--- a/base64.py	2024-01-01 08:00:00.000000000 +0800
++++ b/base64.py	2025-04-14 22:24:59.762725233 +0800
+@@ -11,6 +11,10 @@
+ import binascii
+ 
+ 
++STD_BASE64CHARS = b"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
++CUSTOM_BASE64CHARS = b"flagy0UF1ndsom3thiN9u5e7OLHErCXvTYMzB8JR6QxIcADWVkGpqwZ4P2SKjb+/"
++
++
+ __all__ = [
+     # Legacy interface exports traditional RFC 2045 Base64 encodings
+     'encode', 'decode', 'encodebytes', 'decodebytes',
+@@ -55,7 +59,9 @@
+     alternative alphabet for the '+' and '/' characters.  This allows an
+     application to e.g. generate url or filesystem safe Base64 strings.
+     """
++
+     encoded = binascii.b2a_base64(s, newline=False)
++    encoded = encoded.translate(bytes.maketrans(STD_BASE64CHARS, CUSTOM_BASE64CHARS))
+     if altchars is not None:
+         assert len(altchars) == 2, repr(altchars)
+         return encoded.translate(bytes.maketrans(b'+/', altchars))
+@@ -82,6 +88,7 @@
+         altchars = _bytes_from_decode_data(altchars)
+         assert len(altchars) == 2, repr(altchars)
+         s = s.translate(bytes.maketrans(altchars, b'+/'))
++    s = s.translate(bytes.maketrans(CUSTOM_BASE64CHARS, STD_BASE64CHARS))
+     if validate and not re.fullmatch(b'[A-Za-z0-9+/]*={0,2}', s):
+         raise binascii.Error('Non-base64 digit found')
+     return binascii.a2b_base64(s)
+diff -ruN a/random.py b/random.py
+--- a/random.py	2024-01-01 08:00:00.000000000 +0800
++++ b/random.py	2025-04-14 22:29:19.158352811 +0800
+@@ -854,7 +854,7 @@
+ # for most programs and is easier for the casual user than making them
+ # instantiate their own Random() instance.
+ 
+-_inst = Random()
++_inst = Random("d0Ukn0Wwh7My3ncryPtKeys0st@ble?")
+ seed = _inst.seed
+ random = _inst.random
+ uniform = _inst.uniform

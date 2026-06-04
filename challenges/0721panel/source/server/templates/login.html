@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-cmn-Hans">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>0721 管理系统 - 登录</title>
+</head>
+<body>
+    <form method="post">
+        <h1>0721 管理系统 Demo - 登录</h1>
+        {% if error %}
+        <p style="color: red;">{{ error }}</p>
+        {% endif %}
+        <span>账户:</span>
+        <input type="text" name="username" required>
+        <br>
+        <span>密码:</span>
+        <input type="password" name="password" required>
+        <br>
+        <br>
+        <button type="submit">登录</button>
+        <button type="button"><a href="/register" style="text-decoration: none; color: inherit;">注册</a></button>
+    </form>
+</body>
+</html>

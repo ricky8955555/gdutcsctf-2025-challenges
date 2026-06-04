@@ -1,0 +1,18 @@
+title: Neko Q&A - 2
+result: flag{}
+report: http://172.17.0.1:6572/submit
+problems:
+  - id: b7d43481-1636-4c95-a1d9-19f25584ea39
+    question: "前几周作为二次元（自称）的线虫（他称）rk 去了某个漫展玩，你能通过他拍的图片找到这个漫展的开展的 **具体地点** 吗？(12 个字)\n\n
+      [![pEfregO.webp](https://s21.ax1x.com/2025/04/15/pEfregO.webp)](https://imgse.com/i/pEfregO)"
+    validation: '\S{12}'
+    answers: ["广州健康方舟会议会展中心"]
+  - id: b744bb0a-bc61-46ce-b1b8-f292d983890d
+    question: "在这个漫展上，rk 看到了一个非常棒的 CRYCHIC 立牌并且~~破费~~买了下来，你知道他在哪个摊位购买的立牌吗？请写下 **摊位号**。(摊位号由 **1 位大写字母和 1~3 位数字组成**，数字部分 **不含前导零**，格式示例：`B8`)\n\n
+      [![pEfrOqH.webp](https://s21.ax1x.com/2025/04/16/pEfrOqH.webp)](https://imgse.com/i/pEfrOqH)"
+    validation: '[A-Z][1-9][0-9]{0,2}'
+    answers: ["D79"]
+  - id: 7feb7ac0-1bd1-4951-936f-6e487be0e22e
+    question: "你知道这个漫展宣传海报和官方微博头像的画师是哪位吗，请写出 TA 目前正在连载的 **作品名**、**最开始连载的网站名称**（作品名和连载网站名称若不是中文 **无需翻译**，各部分之间 **使用 `-` 连接**，中间 **无需添加空格**，格式示例：`お兄ちゃんはおしまい！-pixiv`）"
+    validation: '\S+-\S+'
+    answers: ["「お前ごときが魔王に勝てると思うな」と勇者パーティを追放されたので、王都で気ままに暮らしたい-コミックライド"]

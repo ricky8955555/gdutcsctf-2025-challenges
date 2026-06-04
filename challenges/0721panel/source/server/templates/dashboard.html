@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-cmn-Hans">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>0721 管理系统 - 面板</title>
+</head>
+<body>
+    <div>
+        <a href="/login">返回</a>
+        <div id="users">
+            <h2>用户信息</h2>
+        </div>
+        <div id="download">
+            <h2>下载文件</h2>
+            <form action="/api/download" method="get">
+                <span>路径:</span>
+                <input type="text" name="path">
+                <button type="submit">下载</button>
+            </form>
+        </div>
+    </div>
+    <script>
+        const permissions = {0: 'superuser', 1: 'administrator', 2: 'guest'}
+        const usersEle = document.getElementById('users')
+        fetch('/api/users?fields=username&fields=permission').then(
+            response => response.json()
+        ).then(
+            users => {
+                if (users.detail !== undefined) {
+                    const para = document.createElement('p')
+                    para.innerText = `API 返回错误: ${users.detail}`
+                    usersEle.appendChild(para)
+                    return
+                }
+                for (const user of users) {
+                    const para = document.createElement('p')
+                    para.innerText = `用户名: ${user.username}, 权限: ${permissions[user.permission]}`
+                    usersEle.appendChild(para)
+                }
+            }
+        ).catch(err => {
+            const para = document.createElement('p')
+            para.innerText = `请求失败: ${err}`
+            usersEle.appendChild(para)
+        })
+    </script>
+</body>
+</html>

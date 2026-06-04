@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-cmn-Hans">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>0721 管理系统 - 注册</title>
+</head>
+<body>
+    <form method="post">
+        <h1>0721 管理系统 Demo - 注册</h1>
+        <p>注意: 该系统最多可容纳 30 个注册用户，当超过 30 个时，最旧的用户将会自动被清除掉</p>
+        {% if error %}
+        <p style="color: red;">{{ error }}</p>
+        {% endif %}
+        <span>账户:</span>
+        <input type="text" name="username" required>
+        <br>
+        <span>密码:</span>
+        <input type="password" name="password" required>
+        <br>
+        <br>
+        <button type="submit">注册</button>
+        <button type="button"><a href="/login" style="text-decoration: none; color: inherit;">登录</a></button>
+    </form>
+</body>
+</html>
